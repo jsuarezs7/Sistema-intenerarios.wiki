@@ -7,7 +7,7 @@
 ***
 # **ANALISIS**
 
-* [Requerimientos](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/Requerimientos)
+* [Requerimientos](https://github.com/jsuarezs7/Sistema-intenerarios/wiki/Requerimientos-funcionales-y-no-funcionales)
 * [Casos de uso](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/Casos-de-uso)
 
 ***
