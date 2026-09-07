@@ -14,7 +14,7 @@
 # **DISEÑOS UML DE LA SOLUCION**
 
 * [Diagrama Casos De Uso](https://github.com/jsuarezs7/Sistema-intenerarios/wiki/Diagrama-de-casos-de-uso)
-* [Diagrama De Clases](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/Diagrama-De-Clases)
+* [Diagrama De Clases](https://github.com/jsuarezs7/Sistema-intenerarios/wiki/Diagrama-de-clases)
 
 
 ***
