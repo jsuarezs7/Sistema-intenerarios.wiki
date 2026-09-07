@@ -8,7 +8,7 @@
 # **ANALISIS**
 
 * [Requerimientos](https://github.com/jsuarezs7/Sistema-intenerarios/wiki/Requerimientos-funcionales-y-no-funcionales)
-* [Casos de uso](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/Casos-de-uso)
+* [Casos de uso](https://github.com/jsuarezs7/Sistema-intenerarios/wiki/Casos-de-uso)
 
 ***
 # **DISEÑOS UML DE LA SOLUCION**
