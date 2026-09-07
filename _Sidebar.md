@@ -1,7 +1,7 @@
 ***
 # **MODELO CONCEPTUAL**
 
-* [Enunciado del proyecto](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/Enunciado-del-proyecto)
+* [Enunciado del proyecto](https://github.com/jsuarezs7/Sistema-intenerarios/wiki/Proyecto)
 * [Modelo conceptual](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/Modelo-conceptual)
 
 ***
