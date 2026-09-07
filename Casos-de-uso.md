@@ -1,12 +1,6 @@
-# 7. Casos de Uso
+# Casos de Uso
 
-## 7.1 Diagrama de casos de uso
-
-El siguiente diagrama resume los actores y casos de uso principales, junto con las relaciones «incluye» entre ellos.
-
-image
-
-## 7.2 Especificación de casos de uso
+## Especificación de casos de uso
 
 <table>
   <thead>
@@ -470,7 +464,7 @@ image
 
 <br>
 
-# 8. Matriz de Trazabilidad
+# Matriz de Trazabilidad
 
 La siguiente matriz relaciona cada requerimiento funcional con el o los casos de uso que lo satisfacen, permitiendo verificar la cobertura completa de los requerimientos.
 
