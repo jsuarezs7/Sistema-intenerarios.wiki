@@ -1,4 +1,4 @@
-# 5. Requerimientos Funcionales
+# Requerimientos Funcionales
 
 <p>
 A continuación se listan los requerimientos funcionales (RF), asociados al servicio o componente responsable de su implementación.
@@ -103,7 +103,7 @@ A continuación se listan los requerimientos funcionales (RF), asociados al serv
 
 ---
 
-# 6. Requerimientos No Funcionales
+# Requerimientos No Funcionales
 
 <p>
 Los requerimientos no funcionales (RNF) describen atributos de calidad transversales al sistema, exigidos explícitamente por el reto: resiliencia, observabilidad, desacoplamiento y despliegue mediante contenedores, entre otros.
