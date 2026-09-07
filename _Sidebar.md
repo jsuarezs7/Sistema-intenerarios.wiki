@@ -16,7 +16,7 @@
 * [Diagrama Casos De Uso](https://github.com/jsuarezs7/Sistema-intenerarios/wiki/Diagrama-de-casos-de-uso)
 * [Diagrama De Clases](https://github.com/jsuarezs7/Sistema-intenerarios/wiki/Diagrama-de-clases)
 * [Diagrama De Componentes](https://github.com/jsuarezs7/Sistema-intenerarios/wiki/Diagrama-de-componentes)
-
+* [Diagrama De Objetos](https://github.com/jsuarezs7/Sistema-intenerarios/wiki/Diagrama-de-objetos)
 
 ***
 # **PRUEBAS**
