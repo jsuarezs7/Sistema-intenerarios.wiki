@@ -1,4 +1,4 @@
-### **Proyecto de Ingeniería de Software / App de venta de vehículos usados**
+### **Proyecto de Arquitectura de software Emergentes / Sistema de Itinerarios Personales**
 
 <!DOCTYPE html>
 <html lang="es">
