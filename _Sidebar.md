@@ -2,7 +2,7 @@
 # **MODELO CONCEPTUAL**
 
 * [Enunciado del proyecto](https://github.com/jsuarezs7/Sistema-intenerarios/wiki/Proyecto)
-* [Arquitectura](https://github.com/jsuarezs7/Sistema-intenerarios/wiki/Arquitecrura)
+* [Arquitectura](https://github.com/jsuarezs7/Sistema-intenerarios/wiki/Arquitectura)
 
 ***
 # **ANALISIS**
